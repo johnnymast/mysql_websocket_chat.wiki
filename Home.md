@@ -10,10 +10,24 @@ This boilerplate can be used as a starting point for all kinds of realtime work 
 
 
 ## Features
-This project was started a 
+The boilerplate is fairly rich with features to start with. The following functions are supported.
+
+- [x] Chat indicators for who is typing a new message
+- [x] Sending and receiving private messages from other
+- [x] One chat channel for multiple chat clients to connect to
+- [x] 
 
 
+## Features that might be added
+Of course work is never complete, that's why I completed a small list of features that might be added to later versions of the project. 
+
+- [ ] SSL support for the WebSocket server
+- [ ] Translation for index.php
+- [ ] Multi Channel support
+- [ ] Emoticon support
+- [ ] Backend cms ?
+- [ ] More detailed documentation
 
 ## Author
 
-This package is created and maintained by [Johnny Mast](mailto:mastjohnny@gmail.com). In my 28 years of development, I have bad many roles to my name. System administrator / Web developer and since 2018 I can add Game Developer to that list.
+This package is created and maintained by [Johnny Mast](mailto:mastjohnny@gmail.com). In my 28 years of development, I have had many roles in my name. System administrator / Web developer and since 2018 I can add Game Developer to that list.
