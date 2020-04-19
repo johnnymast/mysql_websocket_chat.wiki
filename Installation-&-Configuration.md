@@ -1,6 +1,5 @@
 # Downloading the project
-Installing the project using composer is hands down the easiest way to get started. This method will download the project from GitHub
-and automatically install its dependencies for you. Presuming you installed composer (step 1) execute the following commands on the command-line.
+Installing the project using composer is hands down the easiest way to get started. This method will download the project from GitHub and automatically install its dependencies for you. Presuming you installed composer execute the following commands on the command-line.
 
 ```bash
 $ composer create-project johnnymast/mysql_websocket_chat chat
@@ -40,9 +39,16 @@ in the [includes/config.php](https://github.com/johnnymast/mysql_websocket_chat/
 
 
 # Fire up the WebSocket server
-
 Before opening the chatroom in a browser you first need to start the WebSocket server. The WebSocket server is the <code>server.php</code> file located in the project root.
 
 ```bash
 $ php ./server.php
+```
+
+# Fire up the WebServer
+You can use any kind of service like apache or nginx to host <code>public/index.php</code>. If you don't have access to one of those you can also use PHP's built-in development webserver.
+
+```bash
+$ cd public
+$ php -S 127.0.0.1:8000
 ```
