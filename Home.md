@@ -29,7 +29,7 @@ Of course, work is never complete, that's why I completed a small list of featur
 - [ ] More detailed documentation
 
 ## Installation
-
+Have a look at the [installation instructions](Installation).
 
 ## The protocol
 For more information see the [protocol](Protocol) page.
