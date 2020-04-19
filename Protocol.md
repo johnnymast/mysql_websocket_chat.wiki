@@ -47,6 +47,7 @@ None
 ```
 
 ## Response
+This response object is sent back to the user requesting the userlist.
 
 ```json
 {
@@ -108,7 +109,8 @@ We are Tavares Bergstrom V
 }
 ```
 # Receiving private message 
-We are Dr. Kailey Douglas
+Only the targeted user will receive this package. In the example below we are the targeted user "Dr. Kailey Douglas".
+
 ```json
 {
   "user": {
