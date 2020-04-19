@@ -13,12 +13,17 @@ This object is communicated over the network to the WebSocket server. That being
 
 Before receiving any information from the WebSocket server we need to register the user with the [User Registration](#user-registration) call. After the user is registered to the WebSocket server you can start sending [User list](#user-list) requests on an interval (WebSocket.js does this every 2000 milliseconds). With the [User list](#user-list) response object, you can update the UI.
 
-WE ARE Mabelle Zboncak 
+PACKAGE == JSON PAYLOAD
+
 
 # User Registration
 
+The registration package is necessary without registering your user you won't receive any channel updates even if requested.
 
 ## Request
+
+In this example we register user **Mabelle Zboncak** with a unique id of **6902f0cb44ab8e48195d585dad60ec0f**. This unique id is just a fake id like a database record id.
+
 ```json
 {
   "user": {
@@ -128,8 +133,10 @@ Only the targeted user will receive this package. In the example below we are th
 ```
 
 # Typing indicator 
+In the example chatroom, we update the UI by showing "User xx: is typing a message". 
 
-## sending
+## Sending
+In the package, we are indicating that **Tavares Bergstrom V** is currently typing a message
 We are Tavares Bergstrom V
 
 ```json
