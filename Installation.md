@@ -12,3 +12,7 @@ $ cd chat
 
 This project can be split into two different components. The WebSocket server is the <code>server.php</code> in the root directory. The second part
 is the frontend part located in <code>public/index.php</code>. For the WebSocket server, there are two configuration options that you can configure in <code>includes/config.php</code>.
+
+| Flag | Description |
+| --- | --- |
+| xx | This flag allows you to configure the WebSocket server's IP-address. By default, the value 127.0.0.1 has been set. |
