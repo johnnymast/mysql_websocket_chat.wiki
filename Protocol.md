@@ -92,7 +92,8 @@ This response object is sent back to the user requesting the userlist.
 ```
 
 # Sending Private message
-We are Tavares Bergstrom V
+
+This package will send a message from user **Tavares Bergstrom V** to the user **Dr. Kailey Douglas**.
 
 ```json
 {
@@ -109,7 +110,7 @@ We are Tavares Bergstrom V
 }
 ```
 # Receiving private message 
-Only the targeted user will receive this package. In the example below we are the targeted user "Dr. Kailey Douglas".
+Only the targeted user will receive this package. In the example below we are the targeted user **Dr. Kailey Douglas** and we receive an private message from **Tavares Bergstrom V**.
 
 ```json
 {
