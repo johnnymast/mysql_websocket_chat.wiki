@@ -1,3 +1,4 @@
+# Downloading the project
 Installing the project using composer is hands down the easiest way to get started. This method will download the project from GitHub
 and automatically install its dependencies for you. Presuming you installed composer (step 1) execute the following commands on the command-line.
 
@@ -8,7 +9,7 @@ $ cd chat
 
 <em>In the above example I am using a mac so my prompt will display different then you if you are on windows.</em>
 
-## Websocket configuration
+# Websocket configuration
 
 This project can be split into two different components. The WebSocket server is the <code>server.php</code> in the root directory. The second part
 is the frontend part located in <code>public/index.php</code>. For the WebSocket server, there are two configuration options that you can configure in <code>includes/config.php</code>.
@@ -21,7 +22,7 @@ is the frontend part located in <code>public/index.php</code>. For the WebSocket
 
 
 
-## Database configuration
+# Database configuration
 
 This server can run either with or without a database. By default i have disabled the use of a database server (<code>ENABLE_DATABASE</code>) but you can enable it by switching the <code>ENABLE_DATABASE</code> to <code>true</code>
 in the [includes/config.php](https://github.com/johnnymast/mysql_websocket_chat/blob/master/includes/config.php) file. 
