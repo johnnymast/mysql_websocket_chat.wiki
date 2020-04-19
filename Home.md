@@ -30,7 +30,7 @@ Of course, work is never complete, that's why I completed a small list of featur
 
 ## The protocol
 
-For more information see the [protocol](Protocol)
+For more information see the [protocol](Protocol) page.
 
 ## Author
 
