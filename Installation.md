@@ -7,3 +7,8 @@ $ cd chat
 ```
 
 <em>In the above example I am using a mac so my prompt will display different then you if you are on windows.</em>
+
+## Websocket configuration
+
+This project can be split into two different components. The WebSocket server is the <code>server.php</code> in the root directory. The second part
+is the frontend part located in <code>public/index.php</code>. For the WebSocket server, there are two configuration options that you can configure in <code>includes/config.php</code>.
