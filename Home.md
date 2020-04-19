@@ -15,11 +15,11 @@ The boilerplate is fairly rich with features to start with. The following functi
 - [x] Chat indicators for who is typing a new message
 - [x] Sending and receiving private messages from other
 - [x] One chat channel for multiple chat clients to connect to
-- [x] 
+- [x] Database logging of chats
 
 
 ## Features that might be added
-Of course work is never complete, that's why I completed a small list of features that might be added to later versions of the project. 
+Of course, work is never complete, that's why I completed a small list of features that might be added to later versions of the project. 
 
 - [ ] SSL support for the WebSocket server
 - [ ] Translation for index.php
