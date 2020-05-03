@@ -31,6 +31,14 @@ Of course, work is never complete, that's why I completed a small list of featur
 ## Installation
 Have a look at the [installation & configuration](Installation-&-Configuration) page.
 
+## Using SSL or 
+
+[Using SSL](Using-SSL)
+
+## Setting up Apache or Nginx as a proxy 
+
+[Setting up a proxy](Proxy Setup)
+
 ## The protocol
 For more information see the [protocol](Protocol) page.
 
